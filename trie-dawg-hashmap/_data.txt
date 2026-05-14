@@ -1,0 +1,363 @@
+==================== Mark-Twain - Default ==========================
+___ Hash ___
+Assembly Time:                          0.0980s
+Traversal of Entire Data Structure:     0.0380s
+Binary File Write Time:                 0.0330s
+Binary File Load Time:                  0.0360s
+File Size:                              0.25 MB
+
+___ Trie ___
+Assembly Time:                          0.0320s
+Traversal of Entire Data Structure:     0.0480s
+Binary File Write Time:                 0.3090s
+Binary File Load Time:                  0.4210s
+File Size:                              2.94 MB
+
+___ DAWG ___
+Assembly Time:                          0.0380s
+Traversal of Entire Data Structure:     0.0370s
+Binary File Write Time:                 0.0720s
+Binary File Load Time:                  0.0970s
+File Size:                              0.61 MB
+
+==================== Mark-Twain - Custom ==========================
+___ Hash ___
+Assembly Time:                          0.0640s
+Traversal of Entire Data Structure:     0.0160s
+Binary File Write Time:                 0.0110s
+Binary File Load Time:                  0.0390s
+File Size:                              0.32 MB
+
+___ Trie ___
+Assembly Time:                          0.0190s
+Traversal of Entire Data Structure:     0.0150s
+Binary File Write Time:                 0.1390s
+Binary File Load Time:                  0.6970s
+File Size:                              3.67 MB
+
+___ DAWG ___
+Assembly Time:                          0.0380s
+Traversal of Entire Data Structure:     0.0390s
+Binary File Write Time:                 0.0600s
+Binary File Load Time:                  0.1050s
+File Size:                              0.68 MB
+
+==================== Mark-Twain - Cuckoo ==========================
+___ Hash ___
+Assembly Time:                          0.0440s
+Traversal of Entire Data Structure:     0.0150s
+Binary File Write Time:                 0.0060s
+Binary File Load Time:                  0.0640s
+File Size:                              0.43 MB
+
+___ Trie ___
+Assembly Time:                          0.0280s
+Traversal of Entire Data Structure:     0.0170s
+Binary File Write Time:                 0.4500s
+Binary File Load Time:                  1.3090s
+File Size:                              8.46 MB
+
+___ DAWG ___
+Assembly Time:                          0.0350s
+Traversal of Entire Data Structure:     0.0350s
+Binary File Write Time:                 0.0600s
+Binary File Load Time:                  0.1120s
+File Size:                              0.73 MB
+
+==================== Mark-Twain - Perfect ==========================
+___ Hash ___
+Assembly Time:                          0.0300s
+Rebuild Perfect Hash Time:              0.0100s
+Traversal of Entire Data Structure:     0.0150s
+Binary File Write Time:                 0.0340s
+Binary File Load Time:                  0.0890s
+File Size:                              0.71 MB
+
+___ Trie ___
+Assembly Time:                          0.0140s
+Rebuild Perfect Hash Time:              0.0420s
+Traversal of Entire Data Structure:     0.0140s
+Binary File Write Time:                 0.8200s
+Binary File Load Time:                  1.7670s
+File Size:                              11.25 MB
+
+___ DAWG ___
+Assembly Time:                          0.0320s
+Rebuild Perfect Hash Time:              0.0010s
+Traversal of Entire Data Structure:     0.0320s
+Binary File Write Time:                 0.0830s
+Binary File Load Time:                  0.1540s
+File Size:                              1.07 MB
+
+==================== Procopius - Default ==========================
+___ Hash ___
+Assembly Time:                          0.0860s
+Traversal of Entire Data Structure:     0.0600s
+Binary File Write Time:                 0.0200s
+Binary File Load Time:                  0.0230s
+File Size:                              0.32 MB
+
+___ Trie ___
+Assembly Time:                          0.0440s
+Traversal of Entire Data Structure:     0.0440s
+Binary File Write Time:                 0.8360s
+Binary File Load Time:                  1.2330s
+File Size:                              10.67 MB
+
+___ DAWG ___
+Assembly Time:                          0.1270s
+Traversal of Entire Data Structure:     0.1170s
+Binary File Write Time:                 0.1060s
+Binary File Load Time:                  0.1360s
+File Size:                              1.09 MB
+
+==================== Procopius - Custom ==========================
+___ Hash ___
+Assembly Time:                          0.0710s
+Traversal of Entire Data Structure:     0.0430s
+Binary File Write Time:                 0.0060s
+Binary File Load Time:                  0.0390s
+File Size:                              0.40 MB
+
+___ Trie ___
+Assembly Time:                          0.0440s
+Traversal of Entire Data Structure:     0.0460s
+Binary File Write Time:                 0.4350s
+Binary File Load Time:                  2.2930s
+File Size:                              13.32 MB
+
+___ DAWG ___
+Assembly Time:                          0.1470s
+Traversal of Entire Data Structure:     0.1550s
+Binary File Write Time:                 0.0930s
+Binary File Load Time:                  0.1510s
+File Size:                              1.17 MB
+
+==================== Procopius - Cuckoo ==========================
+___ Hash ___
+Assembly Time:                          0.0740s
+Traversal of Entire Data Structure:     0.0410s
+Binary File Write Time:                 0.0070s
+Binary File Load Time:                  0.1020s
+File Size:                              0.64 MB
+
+___ Trie ___
+Assembly Time:                          0.0600s
+Traversal of Entire Data Structure:     0.0490s
+Binary File Write Time:                 1.6480s
+Binary File Load Time:                  4.6890s
+File Size:                              30.71 MB
+
+___ DAWG ___
+Assembly Time:                          0.1390s
+Traversal of Entire Data Structure:     0.1480s
+Binary File Write Time:                 0.0980s
+Binary File Load Time:                  0.1870s
+File Size:                              1.28 MB
+
+==================== Procopius - Perfect ==========================
+___ Hash ___
+Assembly Time:                          0.1090s
+Rebuild Perfect Hash Time:              0.0010s
+Traversal of Entire Data Structure:     0.0420s
+Binary File Write Time:                 0.0330s
+Binary File Load Time:                  0.1020s
+File Size:                              0.87 MB
+
+___ Trie ___
+Assembly Time:                          0.0470s
+Rebuild Perfect Hash Time:              0.0400s
+Traversal of Entire Data Structure:     0.0450s
+Binary File Write Time:                 2.6980s
+Binary File Load Time:                  6.4220s
+File Size:                              40.80 MB
+
+___ DAWG ___
+Assembly Time:                          0.1460s
+Rebuild Perfect Hash Time:              0.0020s
+Traversal of Entire Data Structure:     0.1500s
+Binary File Write Time:                 0.1230s
+Binary File Load Time:                  0.2140s
+File Size:                              1.65 MB
+
+==================== Plutarch - Default ==========================
+___ Hash ___
+Assembly Time:                          0.2470s
+Traversal of Entire Data Structure:     0.1400s
+Binary File Write Time:                 0.0470s
+Binary File Load Time:                  0.0630s
+File Size:                              0.90 MB
+
+___ Trie ___
+Assembly Time:                          0.1510s
+Traversal of Entire Data Structure:     0.1700s
+Binary File Write Time:                 3.1800s
+Binary File Load Time:                  4.6100s
+File Size:                              38.19 MB
+
+___ DAWG ___
+Assembly Time:                          1.2940s
+Traversal of Entire Data Structure:     1.0800s
+Binary File Write Time:                 0.2880s
+Binary File Load Time:                  0.3900s
+File Size:                              3.27 MB
+
+==================== Plutarch - Custom ==========================
+___ Hash ___
+Assembly Time:                          0.2320s
+Traversal of Entire Data Structure:     0.1370s
+Binary File Write Time:                 0.0110s
+Binary File Load Time:                  0.1160s
+File Size:                              1.15 MB
+
+___ Trie ___
+Assembly Time:                          0.1590s
+Traversal of Entire Data Structure:     0.1650s
+Binary File Write Time:                 1.9140s
+Binary File Load Time:                  8.3840s
+File Size:                              47.66 MB
+
+___ DAWG ___
+Assembly Time:                          1.3710s
+Traversal of Entire Data Structure:     0.8560s
+Binary File Write Time:                 0.2930s
+Binary File Load Time:                  0.4890s
+File Size:                              3.52 MB
+
+==================== Plutarch - Cuckoo ==========================
+___ Hash ___
+Assembly Time:                          0.2620s
+Traversal of Entire Data Structure:     0.1480s
+Binary File Write Time:                 0.0140s
+Binary File Load Time:                  0.2460s
+File Size:                              1.59 MB
+
+___ Trie ___
+Assembly Time:                          0.3120s
+Traversal of Entire Data Structure:     0.1910s
+Binary File Write Time:                 7.3510s
+Binary File Load Time:                  17.6290s
+File Size:                              109.90 MB
+
+___ DAWG ___
+Assembly Time:                          1.1370s
+Traversal of Entire Data Structure:     0.9010s
+Binary File Write Time:                 0.2870s
+Binary File Load Time:                  0.6100s
+File Size:                              3.96 MB
+
+==================== Plutarch - Perfect ==========================
+___ Hash ___
+Assembly Time:                          0.2680s
+Rebuild Perfect Hash Time:              0.0050s
+Traversal of Entire Data Structure:     0.1640s
+Binary File Write Time:                 0.1040s
+Binary File Load Time:                  0.2720s
+File Size:                              2.45 MB
+
+___ Trie ___
+Assembly Time:                          0.2830s
+Rebuild Perfect Hash Time:              0.1720s
+Traversal of Entire Data Structure:     0.1490s
+Binary File Write Time:                 10.9240s
+Binary File Load Time:                  22.6450s
+File Size:                              145.93 MB
+
+___ DAWG ___
+Assembly Time:                          1.1120s
+Rebuild Perfect Hash Time:              0.0060s
+Traversal of Entire Data Structure:     0.8020s
+Binary File Write Time:                 0.4130s
+Binary File Load Time:                  0.6500s
+File Size:                              4.84 MB
+
+==================== Pliny - Default ==========================
+___ Hash ___
+Assembly Time:                          0.4400s
+Traversal of Entire Data Structure:     0.2440s
+Binary File Write Time:                 0.1190s
+Binary File Load Time:                  0.1670s
+File Size:                              2.50 MB
+
+___ Trie ___
+Assembly Time:                          0.3680s
+Traversal of Entire Data Structure:     0.3100s
+Binary File Write Time:                 5.4710s
+Binary File Load Time:                  7.0910s
+File Size:                              59.03 MB
+
+___ DAWG ___
+Assembly Time:                          4.3610s
+Traversal of Entire Data Structure:     3.1780s
+Binary File Write Time:                 0.6680s
+Binary File Load Time:                  0.8430s
+File Size:                              6.37 MB
+
+==================== Pliny - Custom ==========================
+___ Hash ___
+Assembly Time:                          0.4710s
+Traversal of Entire Data Structure:     0.2440s
+Binary File Write Time:                 0.0300s
+Binary File Load Time:                  0.2880s
+File Size:                              3.13 MB
+
+___ Trie ___
+Assembly Time:                          0.2790s
+Traversal of Entire Data Structure:     0.2710s
+Binary File Write Time:                 3.3660s
+Binary File Load Time:                  13.0400s
+File Size:                              73.67 MB
+
+___ DAWG ___
+Assembly Time:                          5.0750s
+Traversal of Entire Data Structure:     3.2200s
+Binary File Write Time:                 0.5170s
+Binary File Load Time:                  0.9170s
+File Size:                              7.00 MB
+
+==================== Pliny - Cuckoo ==========================
+___ Hash ___
+Assembly Time:                          0.4240s
+Traversal of Entire Data Structure:     0.2520s
+Binary File Write Time:                 0.0320s
+Binary File Load Time:                  0.5330s
+File Size:                              4.00 MB
+
+___ Trie ___
+Assembly Time:                          0.4890s
+Traversal of Entire Data Structure:     0.3880s
+Binary File Write Time:                 11.3240s
+Binary File Load Time:                  26.4100s
+File Size:                              169.84 MB
+
+___ DAWG ___
+Assembly Time:                          3.5320s
+Traversal of Entire Data Structure:     3.0840s
+Binary File Write Time:                 0.6910s
+Binary File Load Time:                  1.5250s
+File Size:                              8.87 MB
+
+==================== Pliny - Perfect ==========================
+___ Hash ___
+Assembly Time:                          0.4500s
+Rebuild Perfect Hash Time:              0.0240s
+Traversal of Entire Data Structure:     0.2970s
+Binary File Write Time:                 0.3050s
+Binary File Load Time:                  0.7450s
+File Size:                              6.57 MB
+
+___ Trie ___
+Assembly Time:                          0.4350s
+Rebuild Perfect Hash Time:              0.2800s
+Traversal of Entire Data Structure:     0.2870s
+Binary File Write Time:                 20.1370s
+Binary File Load Time:                  35.6290s
+File Size:                              225.39 MB
+
+___ DAWG ___
+Assembly Time:                          3.2520s
+Rebuild Perfect Hash Time:              0.0210s
+Traversal of Entire Data Structure:     2.6000s
+Binary File Write Time:                 0.9340s
+Binary File Load Time:                  1.3480s
+File Size:                              10.47 MB
